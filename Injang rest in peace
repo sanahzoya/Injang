@@ -1,0 +1,23 @@
+import turtle 
+
+# Set up the screen and background color
+screen = turtle.Screen()
+screen.bgcolor("lightblue") # Change background color here
+
+# Create the turtle object
+t = turtle.Turtle()
+t.pensize(5)
+t.speed(3)
+
+# List of colors for each side of the square
+colors = ["red", "green", "blue", "orange"]
+
+# draw the square
+for i in range(4):
+    t.pencolor(colors[i]) # Change pen color for each side
+    t.forward(100) # Move forward by 100 units
+    t.left(90) # Turn left by 90 degrees
+
+# Keep the window open
+turtle.done()
+
